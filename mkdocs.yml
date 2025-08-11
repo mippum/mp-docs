@@ -1,1 +1,30 @@
-site_name: My Docs
+site_name: Mippum Documentations
+site_description: 미쁨에듀의 문서 저장소 입니다.
+site_author: mippum
+
+theme:
+  name: material
+  language: ko
+  logo: assets/logo.jpg
+  favicon: assets/logo.jpg
+
+nav:
+  - Home: index.md
+  - About: about.md
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - footnotes
+  - admonition
+  - codehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/mippum
+
+plugins:
+  - search
