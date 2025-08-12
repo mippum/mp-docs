@@ -10,6 +10,14 @@
         "isDefault": true
       },
       "problemMatcher": []
+    },
+    {
+      "label": "Make window-install",
+      "type": "shell",
+      "command": "make window-install",
+      "group": {
+        "kind": "build"
+      },
     }
   ]
 }
